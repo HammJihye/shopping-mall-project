@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>쇼핑몰 프로젝트</title>
+</head>
+<body>
+    <header>
+        <div class="dropdown-menu">
+            <button class="dropbtn"><i class="fa-solid fa-bars"></i></button>
+            <ul class="drop-content">
+                <li><a href="">뷰티</a></li>
+                <li><a href="">신발</a></li>
+                <li><a href="">상의</a></li>
+            </ul>
+        </div>
+        <nav class="nav-links"><!--링크 모음-->
+            <ul>
+                <li><a href="">BEAUTY</a></li>
+                <li><a href="">PLAYER</a></li>
+                <li><a href="">OUTLET</a></li>
+            </ul>
+        </nav>
+        <div class="top-bar"><!--로그인, 회원가입-->
+            <a href="">로그인</a>
+            <a href="">회원가입</a>
+            <a href="">장바구니</a>
+        </div>
+        <div class="logo-area">
+            <h2>SINSA</h2>
+        </div>
+        <form action="" class="search-area">
+            <input type="text" placeholder="검색어를 입력하세요">
+            <button><i class="fa-solid fa-magnifying-glass"></i></button>
+        </form>
+    </header>
+    <main>
+        <section class="main-banner">
+            <img id="mainImg" class="slide" src="img/product1.jpg" alt="">
+            <button id="previousBtn"><i class="fa-solid fa-arrow-left"></i></button>
+            <button id="nextBtn"><i class="fa-solid fa-arrow-right"></i></button>
+        </section>
+        <div class="content-area">
+            <section class="productList-area">
+                <h3>여름 할인 상품</h3>
+                <div id="productList" class="product-list"></div>
+            </section>
+            <section class="basket-area" id="basketArea">
+                <p>장바구니</p>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-links">
+            <nav>
+                <p>어바웃 신사</p>
+                <ul>
+                    <li><a href="">회사 소개</a></li>
+                    <li><a href="">비즈니스 소개</a></li>
+                    <li><a href="">지속 가능성</a></li>
+                </ul>
+            </nav>
+            <nav>
+                <p>파트너 지원</p>
+                <ul>
+                    <li><a href="">입점 문의</a></li>
+                    <li><a href="">광고 제휴 문의</a></li>
+                </ul>
+            </nav>
+        </div>
+        <p class="right-text">© ALL RIGHTS RESERVED</p>
+    </footer>
+    <script src="js/app.js"></script>
+    <script src="https://kit.fontawesome.com/2d92769167.js" crossorigin="anonymous"></script><!--아이콘 링크-->
+</body>
+</html>
